@@ -1,0 +1,5 @@
+faas-gateway
+*.test
+*.out
+/tmp/faas-work/
+.DS_Store
